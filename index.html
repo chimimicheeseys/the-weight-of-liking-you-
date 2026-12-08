@@ -1,1 +1,365 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Weight of Liking You</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+:root {
+  --bg: #171311;
+  --paper: #e8dcc9;
+  --muted: #a99a89;
+  --rose: #b78c82;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--paper);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+}
+
+button { font: inherit; cursor: pointer; }
+
+.hero {
+  min-height: 100svh;
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(#17131155,#171311e8),
+  url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1200');
+  background-position: center;
+  background-size: cover;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c4a99b;
+}
+
+h1 {
+  font: italic 400 clamp(42px, 11vw, 76px)/1.13 'Playfair Display', serif;
+  max-width: 650px;
+  margin: 28px 0 18px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #d2c3b4;
+  line-height: 2;
+}
+
+.start {
+  margin-top: 48px;
+  border: 1px solid #c4a99b88;
+  background: transparent;
+  color: var(--paper);
+  padding: 15px 30px;
+  letter-spacing: 2px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.start:hover { background: #ffffff12; }
+
+main {
+  max-width: 680px;
+  padding: 70px 25px;
+  margin: auto;
+}
+
+.section { margin-bottom: 100px; }
+
+.number {
+  color: var(--rose);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+h2 {
+  font: italic 400 34px 'Playfair Display', serif;
+  margin: 16px 0;
+}
+
+p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.entry {
+  border-left: 1px solid #a9897966;
+  padding: 5px 0 5px 20px;
+  margin-top: 25px;
+}
+
+.quote {
+  text-align: center;
+  padding: 60px 10px;
+  font: italic 400 27px/1.6 'Playfair Display', serif;
+  color: #d9b8aa;
+}
+
+.letter {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #e8dcc9;
+  color: #392b26;
+  border: none;
+  padding: 23px;
+  margin: 15px 0;
+  font: italic 20px 'Playfair Display', serif;
+  transition: .3s;
+}
+
+.letter small {
+  display: block;
+  font: 10px 'DM Sans', sans-serif;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  color: #826c61;
+}
+
+.letter:hover { transform: translateY(-3px); }
+
+.hidden-message {
+  display: none;
+  padding: 20px;
+  background: #27201c;
+  margin-top: 8px;
+  animation: fade .5s;
+}
+
+.hidden-message p { color: #d1c0b0; }
+
+@keyframes fade {
+  from {opacity:0; transform:translateY(8px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.closing {
+  text-align: center;
+  padding: 80px 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #76665b;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="eyebrow">somewhere between holding on and letting go</div>
+  <h1>The Weight of<br>Liking You</h1>
+  <div class="subtitle">
+    a little too much, for a little too long.<br>
+    a collection of feelings i don’t know what to do with anymore.
+  </div>
+  <button class="start" onclick="document.getElementById('beginning').scrollIntoView({behavior:'smooth'})">
+    Read what's inside ↓
+  </button>
+</section>
+
+<main>
+
+<section class="section" id="beginning">
+  <div class="number">01 — THE BEGINNING</div>
+  <h2>i liked you more than i should have.</h2>
+  <p>
+    i don’t know exactly when it happened. somewhere along the way,
+    you became someone i looked forward to seeing. the smallest things
+    started meaning something to me. your presence, your words,
+    even the little moments that you probably didn’t think twice about.
+  </p>
+  <p>
+    i genuinely liked you. and maybe that’s what makes everything
+    feel so difficult now. because i wasn’t just playing around.
+    i was actually invested.
+  </p>
+</section>
+
+<div class="quote">
+  "i wish liking you didn’t have to feel this exhausting."
+</div>
+
+<section class="section">
+  <div class="number">02 — THE THOUGHT I CAN'T IGNORE</div>
+  <h2>what if you still like her?</h2>
+  <p>
+    there's something i’ve been thinking about, even when i try
+    not to. what if the girl you liked before is still someone
+    you have feelings for?
+  </p>
+  <p>
+    i know i can’t speak for you. i don’t know what’s really
+    going on in your mind. but i believe that feelings can return.
+    someone you once liked can become someone you like again.
+  </p>
+  <p>
+    and honestly, the possibility alone makes me question
+    where i stand. i don’t want to compete with another girl.
+    i don’t want to feel like i’m trying to be chosen over someone.
+    i just wanted to be liked without having to wonder if
+    there’s someone else in your heart.
+  </p>
+</section>
+
+<section class="section">
+  <div class="number">03 — IT’S GETTING DIFFICULT</div>
+  <h2>i’m tired of wondering.</h2>
+  <p>
+    i keep asking myself questions i can’t even answer.
+    do i still have a chance? am i just assuming things?
+    am i holding on because i genuinely see something,
+    or because i don’t want to accept that maybe nothing
+    is going to happen?
+  </p>
+  <p>
+    i’ve 
+tried to understand everything, to be patient,
+and to find reasons to keep hoping. but i’m
+starting to realize how much this uncertainty
+has been affecting me.
+
+</p>
+<p>
+i don’t want my feelings for you to become
+the reason i keep forgetting to take care
+of my own peace.
+</p>
+</section>
+
+<section class="section">
+<div class="number">04 — THE CONFLICT</div>
+<h2>i want to stop, but i still like you.</h2>
+<p>
+that’s the hardest part. i want to stop
+thinking about you so much. i want to stop
+looking for signs and reading between the
+lines. but having feelings isn’t something
+i can switch off overnight.
+</p>
+<p>
+a part of me still wants you. another part
+of me is begging me to stop holding on
+because it’s getting too painful.
+</p>
+</section>
+
+<div class="quote">
+"maybe i don’t need to stop caring about you.
+maybe i just need to stop abandoning myself
+while doing so."
+</div>
+
+<section class="section">
+<div class="number">05 — THINGS I NEVER SAID</div>
+<h2>if i could be completely honest...</h2>
+
+<button class="letter" onclick="toggle('m1')">
+<small>OPEN LETTER 01</small>
+i’m not asking you to choose me.
+</button>
+<div class="hidden-message" id="m1">
+<p>
+i never wanted to compete with anyone.
+i never wanted to convince you that i’m
+worth choosing. i just wanted whatever
+i felt to be something you could genuinely
+feel too. i wanted it to be simple.
+</p>
+</div>
+
+<button class="letter" onclick="toggle('m2')">
+<small>OPEN LETTER 02</small>
+you have no idea how invested i became.
+</button>
+<div class="hidden-message" id="m2">
+<p>
+maybe you don’t see how much thought
+i’ve put into you. how many little things
+i remembered, how much k looked forward
+to seeing you, and how often you crossed
+my mind. i don’t regret being genuine.
+i just wish it didn’t hurt this much.
+</p>
+</div>
+
+<button class="letter" onclick="toggle('m3')">
+<small>OPEN LETTER 03</small>
+i think i need to let go.
+</button>
+<div class="hidden-message" id="m3">
+<p>
+not because you suddenly became someone
+i don’t like. not because everything i felt
+was fake. but because i can’t keep giving
+so much of myself to something that leaves
+me this uncertain. i need to give myself
+a little room to breathe.
+</p>
+</div>
+</section>
+
+<section class="closing">
+<div class="number">06 — MAYBE, THIS IS WHERE I BEGIN AGAIN</div>
+<h2>it was you. it really was.</h2>
+<p>
+i wanted it to be you. i really did.
+but i’m slowly realizing that wanting
+someone so much doesn’t mean i should
+keep hurting myself just to hold onto
+the possibility of them.
+</p>
+<p>
+i don’t know if i’ll stop liking you today,
+tomorrow, or anytime soon. but i hope
+that someday, thinking about you won’t
+feel this heavy anymore.
+</p>
+<p>
+and if i finally choose to let go,
+i hope i won’t feel guilty for choosing myself.
+</p>
+
+<div class="quote">
+"thank you for being someone i genuinely liked.<br>
+i just wish liking you hurt a little less."
+</div>
+</section>
+
+</main>
+
+<footer>
+A FEELING THAT DESERVED TO BE WRITTEN DOWN.
+</footer>
+
+<script>
+function toggle(id) {
+  const message = document.getElementById(id);
+  message.style.display =
+    message.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+
+</body>
+</html>
+
